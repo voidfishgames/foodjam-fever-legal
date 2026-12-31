@@ -63,8 +63,17 @@
       font-size: 15px;
     }
 
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+
     .btn {
       display: inline-block;
+      width: 100%;
+      max-width: 260px;
       background-color: var(--accent);
       color: #ffffff;
       text-decoration: none;
@@ -76,6 +85,16 @@
 
     .btn:hover {
       background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: #fff0ea;
+      color: var(--accent-hover);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: #ffe3d8;
     }
 
     .contact {
@@ -96,7 +115,10 @@
     <div class="eyebrow">VoidFish</div>
     <h1>FoodJam Fever Legal</h1>
     <p>Official legal documentation for <strong>FoodJam Fever</strong> (<code>com.voidfish.foodjamfever</code>).</p>
-    <a class="btn" href="./privacy-policy.html">View Privacy Policy</a>
+    <div class="actions">
+      <a class="btn" href="./privacy-policy.html">View Privacy Policy</a>
+      <a class="btn btn-secondary" href="./terms-of-service.html">View Terms of Service</a>
+    </div>
     <div class="contact">
       Questions? Contact <a href="mailto:voidfishgames@gmail.com">voidfishgames@gmail.com</a>
     </div>
